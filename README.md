@@ -145,7 +145,7 @@ Result: `"Valid"` or `"Suspicious"` with a list of flagged anomalies.
 ### Installation
 
 ```bash
-git clone https://github.com/Hmishra230/OCR_SCANNER.git
+git clone https://github.com/praxshant/FraudLens-AI.git
 cd OCRScanner
 pip install -r requirements.txt
 cp .env .env.local   # edit values if needed
